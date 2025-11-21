@@ -5,3 +5,6 @@ test('suma básica', () => {
 test('suma básica adicional', () => {
   expect(2 + 2).toBe(4);
 });
+test('suma básica adicional', () => {
+  expect(3 + 3).toBe(6);
+});
